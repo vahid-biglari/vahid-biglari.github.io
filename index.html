@@ -3,169 +3,565 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Vahid Biglari</title>
+<title>Dr. Vahid Biglari | AI, Accounting & Analytics</title>
+
 <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
-font-family: Arial, sans-serif;
-margin:0;
-padding:0;
-line-height:1.6;
-background:#f4f6f9;
-color:#333;
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background:#f5f7fa;
+    color:#333;
 }
+
 header{
-background:#003366;
-color:white;
-text-align:center;
-padding:60px 20px;
+    background:linear-gradient(135deg,#003366,#0057a3);
+    color:white;
+    text-align:center;
+    padding:90px 20px;
 }
+
 header h1{
-margin:0;
-font-size:3rem;
+    font-size:3rem;
+    margin-bottom:20px;
 }
+
 header p{
-font-size:1.2rem;
+    max-width:900px;
+    margin:10px auto;
+    font-size:1.2rem;
 }
-nav{
-background:#002244;
-padding:15px;
-text-align:center;
+
+.hero-buttons{
+    margin-top:30px;
 }
-nav a{
-color:white;
-text-decoration:none;
-margin:0 15px;
-font-weight:bold;
-}
-section{
-max-width:1000px;
-margin:auto;
-padding:40px;
-background:white;
-margin-top:20px;
-border-radius:10px;
-box-shadow:0 0 10px rgba(0,0,0,.1);
-}
-h2{
-color:#003366;
-border-bottom:2px solid #003366;
-padding-bottom:10px;
-}
-ul{
-padding-left:20px;
-}
-footer{
-background:#003366;
-color:white;
-text-align:center;
-padding:20px;
-margin-top:30px;
-}
+
 .button{
-display:inline-block;
-padding:12px 20px;
-background:#003366;
-color:white;
-text-decoration:none;
-border-radius:5px;
+    display:inline-block;
+    margin:10px;
+    padding:14px 24px;
+    background:white;
+    color:#003366;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    transition:.3s;
 }
+
+.button:hover{
+    background:#e9ecef;
+}
+
+nav{
+    background:#002244;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#cfe2ff;
+}
+
+section{
+    max-width:1100px;
+    margin:25px auto;
+    padding:40px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+h2{
+    color:#003366;
+    margin-bottom:20px;
+    border-bottom:3px solid #003366;
+    padding-bottom:10px;
+}
+
+h3{
+    color:#0057a3;
+    margin-top:20px;
+}
+
+ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:25px;
+}
+
+.card{
+    background:#f8f9fb;
+    padding:20px;
+    border-radius:8px;
+    border-left:5px solid #003366;
+}
+
+.card h3{
+    margin-top:0;
+}
+
+.cta{
+    text-align:center;
+    background:#003366;
+    color:white;
+}
+
+.cta h2{
+    color:white;
+    border:none;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+}
+
 </style>
+
 </head>
+
 <body>
+
 <header>
-<h1>Dr. Vahid Biglari</h1>
-<p>Accounting Faculty | Shepherd University</p>
-<p>Accounting Education • Artificial Intelligence • Data Analytics</p>
-</header>
-<nav>
-<a href="#about">About</a>
-<a href="#teaching">Teaching</a>
-<a href="#research">Research</a>
-<a href="#presentations">Presentations</a>
-<a href="#cv">CV</a>
-<a href="#contact">Contact</a>
-</nav>
-<section id="about">
-<h2>About Me</h2>
+
+<h1>Empowering Educators and Organizations Through AI, Accounting & Analytics</h1>
+
 <p>
-I am an Accounting faculty member at Shepherd University.
-My teaching and research focus on accounting education,
-artificial intelligence, business analytics, student engagement,
-and preparing students for the future of the accounting profession.
+Helping universities, educators, accounting professionals, and organizations
+leverage Artificial Intelligence, Data Analytics, Power BI, and Accounting
+expertise to improve teaching, learning, productivity, and decision-making.
 </p>
-<p>
-My professional interests include AI integration in accounting
-curricula, experiential learning, data visualization, Power BI,
-and innovative teaching strategies.
-</p>
-</section>
-<section id="teaching">
-<h2>Teaching</h2>
-<ul>
-<li>Principles of Managerial Accounting</li>
-<li>Intermediate Accounting</li>
-<li>Advanced Management Accounting</li>
-<li>Accounting Information Systems</li>
-<li>Business Analytics and Data Visualization</li>
-</ul>
-</section>
-<section id="research">
-<h2>Research Interests</h2>
-<ul>
-<li>Artificial Intelligence in Accounting Education</li>
-<li>Business Analytics and Data Visualization</li>
-<li>Active Learning and Experiential Learning</li>
-<li>Curriculum Innovation</li>
-<li>Professional Readiness and Career Development</li>
-<li>Ethics in Accounting Education</li>
-</ul>
-</section>
-<section id="presentations">
-<h2>Conference Presentations</h2>
-<ul>
-<li>AAA CTLA Conference – AI and Accounting Education</li>
-<li>West Virginia Council of Accounting Educators Conference</li>
-<li>Accounting Curriculum and Technology Integration</li>
-<li>Power BI Applications in Accounting Education</li>
-</ul>
-</section>
-<section id="cv">
-<h2>Curriculum Vitae</h2>
-<p>
-Download my current CV below:
-</p>
-<a class="button" href="CV.docx">
+
+<div class="hero-buttons">
+
+<a class="button" href="#workshops">
+Book a Workshop
+</a>
+
+<a class="button" href="#consulting">
+Consulting Services
+</a>
+
+<a class="button" href="#training">
+Training Programs
+</a>
+
+<a class="button" href="#cv">
 Download CV
 </a>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#services">Services</a>
+<a href="#workshops">Workshops</a>
+<a href="#training">Training</a>
+<a href="#consulting">Consulting</a>
+<a href="#resources">Resources</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="services">
+
+<h2>Services</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>AI Training for Faculty</h3>
+
+<ul>
+<li>AI in Teaching and Learning</li>
+<li>Prompt Engineering</li>
+<li>Microsoft Copilot</li>
+<li>Responsible AI</li>
+<li>Course Design with AI</li>
+<li>Assessment Creation Using AI</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Accounting & Finance Training</h3>
+
+<ul>
+<li>Financial Statement Analysis</li>
+<li>Power BI for Accounting</li>
+<li>Excel for Accountants</li>
+<li>Business Analytics</li>
+<li>Data Visualization</li>
+<li>Accounting Technology Integration</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Consulting & Strategy</h3>
+
+<ul>
+<li>Curriculum Design</li>
+<li>AI Adoption Strategy</li>
+<li>Faculty Development</li>
+<li>Assessment and Accreditation Support</li>
+<li>Learning Analytics</li>
+<li>Data Analytics Projects</li>
+</ul>
+</div>
+
+</div>
+
 </section>
-<section id="contact">
-<h2>Contact Information</h2>
+
+<section id="workshops">
+
+<h2>Featured Workshops</h2>
+
+<h3>AI for Accounting Educators</h3>
+
 <p>
-Email:
+<strong>Available Formats:</strong>
+90-Minute Session • Half-Day Workshop • Full-Day Workshop
+</p>
+
+<p>
+<strong>Ideal Audience:</strong>
+Accounting Faculty, Business Faculty, Academic Leaders, and Faculty Development Centers.
+</p>
+
+<p>
+<strong>Learning Outcomes:</strong>
+</p>
+
+<ul>
+<li>Build AI literacy for accounting educators</li>
+<li>Learn effective prompt engineering techniques</li>
+<li>Integrate AI into coursework and assessment</li>
+<li>Develop responsible AI classroom policies</li>
+<li>Design AI-enhanced learning activities</li>
+</ul>
+
+<p><em>Contact for pricing and availability.</em></p>
+
+<br>
+
+<h3>Power BI for Business Faculty</h3>
+
+<ul>
+<li>Dashboard Development</li>
+<li>Data Visualization Best Practices</li>
+<li>Interactive Classroom Cases</li>
+<li>Business Analytics Projects</li>
+<li>Student Data Storytelling</li>
+</ul>
+
+<p><em>Contact for pricing and availability.</em></p>
+
+</section>
+
+<section id="training">
+
+<h2>Corporate Training Programs</h2>
+
+<p>
+Customized training solutions for organizations, universities,
+professional associations, and corporate teams.
+</p>
+
+<ul>
+
+<li>AI for Finance Professionals</li>
+
+<li>Data Analytics for Managers</li>
+
+<li>Excel & Power BI Boot Camps</li>
+
+<li>Financial Analysis Workshops</li>
+
+<li>AI Adoption and Change Management</li>
+
+<li>Business Intelligence for Decision Makers</li>
+
+<li>Accounting Analytics and Dashboarding</li>
+
+</ul>
+
+</section>
+
+<section id="consulting">
+
+<h2>Consulting Services</h2>
+
+<p>
+Helping organizations successfully implement AI, data analytics,
+and innovative educational strategies.
+</p>
+
+<ul>
+
+<li>AI Strategy and Adoption</li>
+
+<li>Curriculum Innovation</li>
+
+<li>Faculty Development Programs</li>
+
+<li>Assessment and Assurance of Learning</li>
+
+<li>Accreditation Preparation Support</li>
+
+<li>Power BI Dashboard Development</li>
+
+<li>Data Analytics and Reporting Projects</li>
+
+<li>Educational Technology Implementation</li>
+
+</ul>
+
+</section>
+
+<section id="resources">
+
+<h2>Free Resources</h2>
+
+<p>
+Practical resources designed to help educators and professionals
+implement AI, analytics, and technology effectively.
+</p>
+
+<ul>
+
+<li>AI Prompts for Educators</li>
+
+<li>Power BI Dashboards</li>
+
+<li>Accounting Templates</li>
+
+<li>Classroom Activities</li>
+
+<li>Assessment Tools</li>
+
+<li>Microsoft Copilot Resources</li>
+
+<li>Faculty AI Guides</li>
+
+</ul>
+
+</section>
+
+<section id="testimonials">
+
+<h2>Testimonials</h2>
+
+<p>
+Testimonials from workshop participants, conference attendees,
+universities, and consulting clients will be featured here.
+</p>
+
+<p><em>Coming Soon</em></p>
+
+</section>
+
+<section id="about">
+
+<h2>About Dr. Vahid Biglari</h2>
+
+<div class="about-grid">
+
+<div>
+
+<p>
+
+Dr. Vahid Biglari is a CPA, accounting educator, researcher,
+trainer, and consultant specializing in artificial intelligence,
+accounting education, business analytics, and data visualization.
+
+</p>
+
+<p>
+
+His work focuses on helping educators, universities,
+and organizations leverage emerging technologies to improve
+learning outcomes, increase productivity, and support
+data-driven decision-making.
+
+</p>
+
+<p>
+
+He has taught accounting, analytics, and finance courses
+at institutions in the United States and internationally,
+presented at academic conferences, and led workshops on AI,
+accounting education, Power BI, and teaching innovation.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Credentials</h3>
+
+<ul>
+
+<li>PhD in Accounting</li>
+
+<li>Certified Public Accountant (CPA)</li>
+
+<li>Assistant Professor of Accounting</li>
+
+<li>Conference Presenter</li>
+
+<li>Faculty Trainer</li>
+
+<li>Researcher in AI & Accounting Education</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="cv">
+
+<h2>Curriculum Vitae</h2>
+
+<p>
+Download a copy of my full academic and professional CV.
+</p>
+
+<br>
+
+<a class="button" href="CV.docx" target="_blank">
+Download CV
+</a>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready to Bring AI and Analytics to Your Organization?</h2>
+
+<p>
+Let's discuss workshops, consulting opportunities,
+faculty development programs, and customized training solutions.
+</p>
+
+<br>
+
+<a class="button" href="#contact">
+Schedule a Discovery Call
+</a>
+
+</section>
+
+<section id="contact">
+
+<h2>Let's Work Together</h2>
+
+<p>
+Interested in a workshop, speaking engagement,
+training program, or consulting project?
+</p>
+
+<br>
+
+<a class="button" href="mailto:vbiglari@shepherd.edu">
+Schedule a Discovery Call
+</a>
+
+<a class="button" href="mailto:vbiglari@shepherd.edu">
+Request a Workshop Proposal
+</a>
+
+<br><br>
+
+<p>
+
+<strong>Email:</strong>
+
 <a href="mailto:vbiglari@shepherd.edu">
 vbiglari@shepherd.edu
 </a>
+
 </p>
+
+<br>
+
 <p>
-Shepherd University<br>
-Department of Accounting
+
+<a href="https://www.linkedin.com/in/vahid-biglari-ph-d-cpa-56652b100/" target="_blank" rel="noopener noreferrer">
+LinkedIn
+</a>
+
+&nbsp;|&nbsp;
+
+<a href="https://scholar.google.com/citations?user=ehfLmGoAAAAJ&hl=en&inst=2218640278780753700" target="_blank" rel="noopener noreferrer">
+Google Scholar
+</a>
+
 </p>
-<p>
-    <a href="https://www.linkedin.com/in/vahid-biglari-ph-d-cpa-56652b100/" target="_blank" rel="noopener noreferrer">
-        LinkedIn Profile
-    </a>
-</p>
-<p>
-    <a href="https://scholar.google.com/citations?user=ehfLmGoAAAAJ&hl=en&inst=2218640278780753700" target="_blank" rel="noopener noreferrer">
-        Google Scholar
-    </a>
-</p>
+
 </section>
+
 <footer>
+
 <p>
-© 2026 Dr. Vahid Biglari
+© 2026 Dr. Vahid Biglari | AI • Accounting • Analytics
 </p>
+
 </footer>
+
 </body>
 </html>
-
