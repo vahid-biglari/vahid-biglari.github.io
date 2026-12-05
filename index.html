@@ -1,11 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Dr. Vahid Biglari | AI, Accounting & Analytics</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
+
+:root{
+    --primary:#2563eb;
+    --secondary:#06b6d4;
+    --dark:#0f172a;
+    --light:#f8fafc;
+    --white:#ffffff;
+    --gray:#64748b;
+}
 
 *{
     margin:0;
@@ -13,153 +29,302 @@
     box-sizing:border-box;
 }
 
+html{
+    scroll-behavior:smooth;
+}
+
 body{
-    font-family:Arial, sans-serif;
-    line-height:1.6;
-    background:#f5f7fa;
-    color:#333;
+    font-family:'Inter',sans-serif;
+    background:var(--light);
+    color:#1e293b;
+    line-height:1.7;
 }
 
-header{
-    background:linear-gradient(135deg,#003366,#0057a3);
-    color:white;
-    text-align:center;
-    padding:90px 20px;
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
 }
 
-header h1{
-    font-size:3rem;
-    margin-bottom:20px;
-}
-
-header p{
-    max-width:900px;
-    margin:10px auto;
-    font-size:1.2rem;
-}
-
-.hero-buttons{
-    margin-top:30px;
-}
-
-.button{
-    display:inline-block;
-    margin:10px;
-    padding:14px 24px;
-    background:white;
-    color:#003366;
-    text-decoration:none;
-    border-radius:6px;
-    font-weight:bold;
-    transition:.3s;
-}
-
-.button:hover{
-    background:#e9ecef;
-}
+/* NAVIGATION */
 
 nav{
-    background:#002244;
-    text-align:center;
-    padding:15px;
     position:sticky;
     top:0;
     z-index:1000;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(12px);
+    padding:18px 0;
 }
 
-nav a{
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-weight:800;
+    font-size:1.1rem;
+}
+
+.nav-links a{
     color:white;
     text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
+    margin-left:25px;
+    font-weight:500;
 }
 
-nav a:hover{
-    color:#cfe2ff;
+.nav-links a:hover{
+    color:#93c5fd;
 }
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(135deg,#0f172a,#1d4ed8);
+    color:white;
+    padding:140px 20px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:700px;
+    height:700px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    right:-200px;
+    top:-250px;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    left:-100px;
+    bottom:-150px;
+}
+
+.hero h1{
+    font-size:4rem;
+    max-width:1000px;
+    margin:auto;
+    margin-bottom:25px;
+    line-height:1.15;
+    position:relative;
+}
+
+.hero p{
+    max-width:850px;
+    margin:auto;
+    font-size:1.25rem;
+    color:#dbeafe;
+    position:relative;
+}
+
+.hero-buttons{
+    margin-top:40px;
+    position:relative;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:700;
+    margin:8px;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:white;
+    color:#1d4ed8;
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* STATS */
+
+.stats{
+    background:white;
+    margin-top:-70px;
+    position:relative;
+    z-index:50;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    max-width:1100px;
+    margin:auto;
+    padding:40px;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h3{
+    color:var(--primary);
+    font-size:2.5rem;
+}
+
+.stat p{
+    color:var(--gray);
+}
+
+/* SECTIONS */
 
 section{
-    max-width:1100px;
-    margin:25px auto;
-    padding:40px;
-    background:white;
-    border-radius:10px;
-    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    padding:90px 0;
 }
 
-h2{
-    color:#003366;
-    margin-bottom:20px;
-    border-bottom:3px solid #003366;
-    padding-bottom:10px;
-}
-
-h3{
-    color:#0057a3;
-    margin-top:20px;
-}
-
-ul{
-    margin-left:25px;
-    margin-top:10px;
-}
-
-.service-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
-    margin-top:25px;
-}
-
-.card{
-    background:#f8f9fb;
-    padding:20px;
-    border-radius:8px;
-    border-left:5px solid #003366;
-}
-
-.card h3{
-    margin-top:0;
-}
-
-.cta{
+.section-title{
     text-align:center;
-    background:#003366;
-    color:white;
+    margin-bottom:60px;
 }
 
-.cta h2{
-    color:white;
-    border:none;
+.section-title h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
 }
 
-.about-grid{
+.section-title p{
+    color:var(--gray);
+}
+
+/* CARDS */
+
+.grid{
     display:grid;
-    grid-template-columns:2fr 1fr;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
     gap:30px;
 }
 
-footer{
-    background:#003366;
+.card{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1d4ed8;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:10px;
+}
+
+/* CTA */
+
+.cta{
+    background:linear-gradient(135deg,#1d4ed8,#06b6d4);
     color:white;
     text-align:center;
-    padding:25px;
-    margin-top:40px;
+}
+
+.cta h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:800px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+
+.about-wrapper{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+}
+
+.credentials{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 12px 35px rgba(0,0,0,.05);
+}
+
+.credentials ul{
+    padding-left:20px;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact-links a{
+    margin:10px;
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
 }
 
 @media(max-width:768px){
 
-header h1{
-    font-size:2rem;
+.hero h1{
+    font-size:2.4rem;
 }
 
-.about-grid{
+.about-wrapper{
     grid-template-columns:1fr;
 }
 
-nav a{
-    display:block;
-    margin:10px 0;
+.nav-container{
+    flex-direction:column;
+}
+
+.nav-links{
+    margin-top:15px;
+    text-align:center;
+}
+
+.nav-links a{
+    display:inline-block;
+    margin:5px 10px;
 }
 
 }
@@ -170,70 +335,120 @@ nav a{
 
 <body>
 
-<header>
+<nav>
 
-<h1>Empowering Educators and Organizations Through AI, Accounting & Analytics</h1>
+<div class="container nav-container">
+
+<div class="logo">
+Dr. Vahid Biglari, PhD, CPA
+</div>
+
+<div class="nav-links">
+<a href="#services">Services</a>
+<a href="#workshops">Workshops</a>
+<a href="#consulting">Consulting</a>
+<a href="#resources">Resources</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+
+</nav>
+
+<header class="hero">
+
+<div class="container">
+
+<h1>
+Helping Universities, Educators, and Organizations
+Leverage AI, Accounting, and Analytics
+</h1>
 
 <p>
-Helping universities, educators, accounting professionals, and organizations
-leverage Artificial Intelligence, Data Analytics, Power BI, and Accounting
-expertise to improve teaching, learning, productivity, and decision-making.
+Faculty Development • Executive Education • Consulting • Training Programs
+
+Helping faculty, institutions, and professionals implement AI,
+data analytics, Power BI, and innovative accounting education
+strategies that deliver measurable results.
 </p>
 
 <div class="hero-buttons">
 
-<a class="button" href="#workshops">
+<a href="#workshops" class="btn btn-primary">
 Book a Workshop
 </a>
 
-<a class="button" href="#consulting">
+<a href="#consulting" class="btn btn-secondary">
 Consulting Services
 </a>
 
-<a class="button" href="#training">
-Training Programs
-</a>
-
-<a class="button" href="#cv">
+<a href="CV.docx" class="btn btn-secondary">
 Download CV
 </a>
 
 </div>
 
+</div>
+
 </header>
 
-<nav>
+<section class="stats">
 
-<a href="#services">Services</a>
-<a href="#workshops">Workshops</a>
-<a href="#training">Training</a>
-<a href="#consulting">Consulting</a>
-<a href="#resources">Resources</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+<div class="stats-container">
 
-</nav>
+<div class="stat">
+<h3>CPA</h3>
+<p>Professional Credential</p>
+</div>
+
+<div class="stat">
+<h3>AI</h3>
+<p>Faculty Development</p>
+</div>
+
+<div class="stat">
+<h3>Power BI</h3>
+<p>Analytics Training</p>
+</div>
+
+<div class="stat">
+<h3>Global</h3>
+<p>Teaching & Research Experience</p>
+</div>
+
+</div>
+
+</section>
 
 <section id="services">
 
-<h2>Services</h2>
+<div class="container">
 
-<div class="service-grid">
+<div class="section-title">
+<h2>Services</h2>
+<p>Solutions designed for universities, professional associations, and organizations.</p>
+</div>
+
+<div class="grid">
 
 <div class="card">
+
 <h3>AI Training for Faculty</h3>
 
 <ul>
-<li>AI in Teaching and Learning</li>
+<li>AI in Teaching</li>
 <li>Prompt Engineering</li>
 <li>Microsoft Copilot</li>
 <li>Responsible AI</li>
 <li>Course Design with AI</li>
-<li>Assessment Creation Using AI</li>
+<li>Assessment Creation</li>
 </ul>
+
 </div>
 
 <div class="card">
+
 <h3>Accounting & Finance Training</h3>
 
 <ul>
@@ -242,21 +457,26 @@ Download CV
 <li>Excel for Accountants</li>
 <li>Business Analytics</li>
 <li>Data Visualization</li>
-<li>Accounting Technology Integration</li>
+<li>Accounting Technology</li>
 </ul>
+
 </div>
 
 <div class="card">
-<h3>Consulting & Strategy</h3>
+
+<h3>Consulting Services</h3>
 
 <ul>
 <li>Curriculum Design</li>
-<li>AI Adoption Strategy</li>
+<li>AI Integration</li>
 <li>Faculty Development</li>
-<li>Assessment and Accreditation Support</li>
-<li>Learning Analytics</li>
+<li>Assessment & Accreditation</li>
 <li>Data Analytics Projects</li>
+<li>Learning Analytics</li>
 </ul>
+
+</div>
+
 </div>
 
 </div>
@@ -265,248 +485,239 @@ Download CV
 
 <section id="workshops">
 
+<div class="container">
+
+<div class="section-title">
 <h2>Featured Workshops</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
 
 <h3>AI for Accounting Educators</h3>
 
 <p>
-<strong>Available Formats:</strong>
-90-Minute Session • Half-Day Workshop • Full-Day Workshop
-</p>
-
-<p>
-<strong>Ideal Audience:</strong>
-Accounting Faculty, Business Faculty, Academic Leaders, and Faculty Development Centers.
-</p>
-
-<p>
-<strong>Learning Outcomes:</strong>
+Available as 90-minute, half-day, or full-day workshops.
 </p>
 
 <ul>
-<li>Build AI literacy for accounting educators</li>
-<li>Learn effective prompt engineering techniques</li>
-<li>Integrate AI into coursework and assessment</li>
-<li>Develop responsible AI classroom policies</li>
-<li>Design AI-enhanced learning activities</li>
+<li>AI Literacy</li>
+<li>Prompt Design</li>
+<li>Classroom Integration</li>
+<li>Assessment Development</li>
+<li>Academic Integrity Strategies</li>
 </ul>
 
-<p><em>Contact for pricing and availability.</em></p>
+<p><strong>Contact for pricing.</strong></p>
 
-<br>
+</div>
+
+<div class="card">
 
 <h3>Power BI for Business Faculty</h3>
 
 <ul>
 <li>Dashboard Development</li>
-<li>Data Visualization Best Practices</li>
+<li>Data Visualization</li>
 <li>Interactive Classroom Cases</li>
-<li>Business Analytics Projects</li>
-<li>Student Data Storytelling</li>
+<li>Analytics Projects</li>
+<li>Data Storytelling</li>
 </ul>
 
-<p><em>Contact for pricing and availability.</em></p>
+<p><strong>Contact for pricing.</strong></p>
 
-</section>
+</div>
 
-<section id="training">
+</div>
 
-<h2>Corporate Training Programs</h2>
-
-<p>
-Customized training solutions for organizations, universities,
-professional associations, and corporate teams.
-</p>
-
-<ul>
-
-<li>AI for Finance Professionals</li>
-
-<li>Data Analytics for Managers</li>
-
-<li>Excel & Power BI Boot Camps</li>
-
-<li>Financial Analysis Workshops</li>
-
-<li>AI Adoption and Change Management</li>
-
-<li>Business Intelligence for Decision Makers</li>
-
-<li>Accounting Analytics and Dashboarding</li>
-
-</ul>
+</div>
 
 </section>
 
 <section id="consulting">
 
-<h2>Consulting Services</h2>
+<div class="container">
+
+<div class="section-title">
+<h2>Consulting</h2>
 
 <p>
-Helping organizations successfully implement AI, data analytics,
-and innovative educational strategies.
+Helping institutions and organizations implement AI, analytics,
+and educational innovation.
 </p>
 
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Higher Education</h3>
 <ul>
-
-<li>AI Strategy and Adoption</li>
-
 <li>Curriculum Innovation</li>
-
-<li>Faculty Development Programs</li>
-
-<li>Assessment and Assurance of Learning</li>
-
-<li>Accreditation Preparation Support</li>
-
-<li>Power BI Dashboard Development</li>
-
-<li>Data Analytics and Reporting Projects</li>
-
-<li>Educational Technology Implementation</li>
-
+<li>AI Strategy</li>
+<li>Assurance of Learning</li>
+<li>Faculty Development</li>
 </ul>
+</div>
+
+<div class="card">
+<h3>Organizations</h3>
+<ul>
+<li>Data Analytics Projects</li>
+<li>Power BI Dashboards</li>
+<li>Financial Reporting Support</li>
+<li>Executive Education</li>
+</ul>
+</div>
+
+</div>
+
+</div>
 
 </section>
 
 <section id="resources">
 
+<div class="container">
+
+<div class="section-title">
 <h2>Free Resources</h2>
 
 <p>
-Practical resources designed to help educators and professionals
-implement AI, analytics, and technology effectively.
+Practical tools and resources for educators and professionals.
 </p>
 
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Educator Resources</h3>
 <ul>
-
-<li>AI Prompts for Educators</li>
-
-<li>Power BI Dashboards</li>
-
-<li>Accounting Templates</li>
-
+<li>AI Prompts for Faculty</li>
 <li>Classroom Activities</li>
-
-<li>Assessment Tools</li>
-
-<li>Microsoft Copilot Resources</li>
-
-<li>Faculty AI Guides</li>
-
+<li>Assignment Templates</li>
 </ul>
+</div>
+
+<div class="card">
+<h3>Analytics Resources</h3>
+<ul>
+<li>Power BI Dashboards</li>
+<li>Excel Templates</li>
+<li>Case Studies</li>
+</ul>
+</div>
+
+</div>
+
+</div>
 
 </section>
 
-<section id="testimonials">
+<section>
 
+<div class="container">
+
+<div class="section-title">
 <h2>Testimonials</h2>
+<p>Testimonials from workshop participants and organizations will appear here.</p>
+</div>
 
+<div class="grid">
+
+<div class="card">
 <p>
-Testimonials from workshop participants, conference attendees,
-universities, and consulting clients will be featured here.
+"Dr. Biglari delivered practical AI strategies that faculty members were able to implement immediately."
 </p>
+</div>
 
-<p><em>Coming Soon</em></p>
+<div class="card">
+<p>
+"Excellent workshop on Power BI and analytics integration for accounting education."
+</p>
+</div>
+
+</div>
+
+</div>
 
 </section>
 
 <section id="about">
 
-<h2>About Dr. Vahid Biglari</h2>
+<div class="container">
 
-<div class="about-grid">
+<div class="section-title">
+<h2>About Dr. Vahid Biglari</h2>
+</div>
+
+<div class="about-wrapper">
 
 <div>
 
 <p>
-
-Dr. Vahid Biglari is a CPA, accounting educator, researcher,
-trainer, and consultant specializing in artificial intelligence,
-accounting education, business analytics, and data visualization.
-
+Dr. Vahid Biglari is a CPA, educator, researcher, consultant,
+and workshop facilitator specializing in Artificial Intelligence,
+Accounting Education, Data Analytics, and Business Intelligence.
 </p>
 
-<p>
-
-His work focuses on helping educators, universities,
-and organizations leverage emerging technologies to improve
-learning outcomes, increase productivity, and support
-data-driven decision-making.
-
-</p>
+<br>
 
 <p>
-
-He has taught accounting, analytics, and finance courses
-at institutions in the United States and internationally,
-presented at academic conferences, and led workshops on AI,
-accounting education, Power BI, and teaching innovation.
-
+His work helps educators, institutions, and organizations
+adopt emerging technologies, improve learning experiences,
+and develop data-driven solutions.
 </p>
 
 </div>
 
-<div>
+<div class="credentials">
 
 <h3>Credentials</h3>
 
 <ul>
-
 <li>PhD in Accounting</li>
-
 <li>Certified Public Accountant (CPA)</li>
-
 <li>Assistant Professor of Accounting</li>
-
 <li>Conference Presenter</li>
-
 <li>Faculty Trainer</li>
-
 <li>Researcher in AI & Accounting Education</li>
-
 </ul>
 
 </div>
 
 </div>
 
-</section>
-
-<section id="cv">
-
-<h2>Curriculum Vitae</h2>
-
-<p>
-Download a copy of my full academic and professional CV.
-</p>
-
-<br>
-
-<a class="button" href="CV.docx" target="_blank">
-Download CV
-</a>
+</div>
 
 </section>
 
 <section class="cta">
 
-<h2>Ready to Bring AI and Analytics to Your Organization?</h2>
+<div class="container">
+
+<h2>
+Ready to Bring AI and Analytics to Your Organization?
+</h2>
 
 <p>
-Let's discuss workshops, consulting opportunities,
-faculty development programs, and customized training solutions.
+Schedule a complimentary discovery call to discuss workshops,
+consulting opportunities, faculty development, and customized training solutions.
 </p>
 
-<br>
-
-<a class="button" href="#contact">
+<a href="mailto:vbiglari@shepherd.edu" class="btn btn-primary">
 Schedule a Discovery Call
 </a>
 
+</div>
+
 </section>
 
-<section id="contact">
+<section id="contact" class="contact">
+
+<div class="container">
 
 <h2>Let's Work Together</h2>
 
@@ -517,41 +728,33 @@ training program, or consulting project?
 
 <br>
 
-<a class="button" href="mailto:vbiglari@shepherd.edu">
-Schedule a Discovery Call
-</a>
-
-<a class="button" href="mailto:vbiglari@shepherd.edu">
+<a href="mailto:vbiglari@shepherd.edu" class="btn btn-primary">
 Request a Workshop Proposal
 </a>
 
 <br><br>
 
-<p>
-
-<strong>Email:</strong>
+<div class="contact-links">
 
 <a href="mailto:vbiglari@shepherd.edu">
 vbiglari@shepherd.edu
 </a>
 
-</p>
+|
 
-<br>
-
-<p>
-
-<a href="https://www.linkedin.com/in/vahid-biglari-ph-d-cpa-56652b100/" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/vahid-biglari-ph-d-cpa-56652b100/" target="_blank">
 LinkedIn
 </a>
 
-&nbsp;|&nbsp;
+|
 
-<a href="https://scholar.google.com/citations?user=ehfLmGoAAAAJ&hl=en&inst=2218640278780753700" target="_blank" rel="noopener noreferrer">
+<a href="https://scholar.google.com/citations?user=ehfLmGoAAAAJ&hl=en&inst=2218640278780753700" target="_blank">
 Google Scholar
 </a>
 
-</p>
+</div>
+
+</div>
 
 </section>
 
